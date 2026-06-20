@@ -1,0 +1,16 @@
+{
+  "name": "research-discovery-loop",
+  "owner": { "name": "Jihoon Moon" },
+  "metadata": {
+    "description": "Idea-to-experiment academic research agent — literature → gap → hypothesis → luminary validation → experiment → stats/figures → verified report",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "research-discovery-loop",
+      "source": "./",
+      "description": "Multi-agent academic research harness. One objective → full discovery loop (literature recon with citation tracing, sharp gap analysis, competing hypotheses, field-luminary validation, fastest validation experiment with precise readouts, statistics + publication figures via a critic-refine loop, reference-verified report + Claude-designed summary deck). Generator≠Evaluator by design; convergence loop-back; reference integrity gate. Field-agnostic.",
+      "category": "workflow"
+    }
+  ]
+}

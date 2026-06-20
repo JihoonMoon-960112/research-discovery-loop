@@ -1,0 +1,13 @@
+{
+  "name": "research-discovery-loop",
+  "version": "1.0.0",
+  "description": "A multi-agent academic research harness: from a one-line objective it runs literature recon (citation-graph tracing) → gap analysis → hypothesis → field-luminary validation → fastest validation experiment → stats/figure code → reference-verified report + summary deck. Built on the principle that the generator and the evaluator must be physically separate — a design whose value is quantified by held-out retrodiction (+25~33 points).",
+  "author": { "name": "Jihoon Moon" },
+  "keywords": ["research", "academic", "agentic", "literature", "hypothesis", "experiment-design", "peer-review", "bioinformatics", "generator-evaluator"],
+  "skills": [
+    "./skills/research-discovery-loop",
+    "./skills/literature-recon",
+    "./skills/experiment-design",
+    "./skills/figure-forge"
+  ]
+}
